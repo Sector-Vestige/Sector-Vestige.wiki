@@ -35,7 +35,7 @@ Rooms should feel occupied. Scatter loose items that make sense for the space �
 
 ### Detail and Flavour
 
-Decals, posters, signs, and flavour objects are encouraged — they give players things to notice and interact with during RP. Keep it **logical** though. Don't put a fishing rod in the CMO's office just because it looks interesting. Detail should reinforce what the room is, not contradict it.
+Decals, posters, signs, and flavour objects are encouraged — they give players things to notice and interact with during RP. Keep it **logical** though. Don't put a gun in the CMO's office just because it looks interesting. Detail should reinforce what the room is, not contradict it.
 
 ### Layout and Spatial Logic
 
@@ -53,4 +53,4 @@ A room's atmosphere should match its purpose. A break room should feel relaxing 
 
 ## Questions
 
-Ask in the mapping channel on the Sector Vestige Discord if you're unsure about anything.
+Ask in the development channel on the Sector Vestige Discord if you're unsure about anything.
