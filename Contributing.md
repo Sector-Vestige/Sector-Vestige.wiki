@@ -111,10 +111,8 @@ If you are unsure about the license of something you want to port, ask in the Se
 
 ## Mapping
 
-- Follow upstream mapping guidelines: https://docs.spacestation14.com/en/space-station-14/mapping.html
-- Test maps thoroughly (power, atmos, gravity, lighting).
-- Sector Vestige-exclusive maps (e.g., shuttles, wrecks) should fit an immersive MRP style.
-- Submit upstream map changes to upstream when possible.
+Mapping guidelines are found here:
+- [Mapping](mapping)
 
 ---
 
