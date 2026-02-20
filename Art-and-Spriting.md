@@ -52,6 +52,9 @@ Readability is key. When adding new sprites, make sure they can be easily recogn
 - Sprites must be **centered within the canvas**
 - **No anti-aliasing** — it conflicts with the item outline shader and doesn't fit the artstyle
 
+<img width="792" height="496" alt="image" src="https://github.com/user-attachments/assets/a023036e-5e0c-4000-8017-5b23374483f0" />
+_This poor sprite has been the victim of anti-aliasing, a process where edges are blurred to stop something from appearing jagged_
+
 Most upstream sprites use a **strong outline** to create contrast and help items stand out against the background.
 You can shade the outline, but keep the contrast between shades reasonable.
 
@@ -67,6 +70,10 @@ Instead, consider subtle off-colour details (rust marks, wear patterns, small hi
 
 Not every sprite needs a high level of detail — keep it appropriate to the object's size.
 
+<img width="358" height="349" alt="image" src="https://github.com/user-attachments/assets/315e72b7-c1ad-45f7-8d9c-8becb90505f6" /> 
+<img width="577" height="568" alt="image" src="https://github.com/user-attachments/assets/1dd97c0e-ca42-4d9c-a8e9-56f321ef99c8" />
+_A door with dithering, compared to a door with no dither_
+
 ---
 
 ## Colour Palettes (KISS Rule)
@@ -78,6 +85,10 @@ Match your colour palette to the size of the object:
 - **Small items** (weapons, in-hands) → small palette
 - **Large items** (doors, machines) → larger palette is fine
 
+<img width="385" height="73" alt="image" src="https://github.com/user-attachments/assets/868c4ad4-67fc-4ad2-b51e-7e45c7092571" />
+<img width="295" height="36" alt="image" src="https://github.com/user-attachments/assets/6f2e1236-4cdd-45a8-9773-99e3a436b10a" />
+_Colour palette of the Airlock compared to the Mk58 Magazine_
+
 Tips:
 - Choose colours that don't blend together when viewed from a distance
 - Look at similar existing items and borrow from their palette to stay consistent with the game's artstyle
@@ -86,9 +97,13 @@ Tips:
 
 ## Mixels
 
-**Mixels** are what happen when you mix multiple resolutions in a single sprite — most commonly seen as 2×2 blobs of hard-contrasting colours.
+**Mixels** are an artifact of mixing multiple resolutions in an image. Avoid using 2x2 blobs of hard contrasting colours, as they make sprites look strange and lose the feeling of a consistent artstyle.
 
 Avoid this. It makes sprites look inconsistent and breaks the visual artstyle.
+
+<img width="317" height="377" alt="image" src="https://github.com/user-attachments/assets/79072f3b-ea3e-4647-b3e1-c47e5e39277b" />
+<img width="313" height="397" alt="image" src="https://github.com/user-attachments/assets/f3181536-6bb5-4591-aad2-9a9cb8e9f944" />
+_The side and pages of the first book shows very well what mixels look like, and how they can be fixed. (Courtesy of Maria64)_
 
 ---
 
